@@ -21,49 +21,22 @@ An async, scalable transaction processing system with **ML-based anomaly detecti
 
 ---
 
-flowchart TD
-
-    A[Input Stream / API Request] --> B[Validation Layer]
-    B --> C[Deduplication Layer]
-    C --> D[Async Queue]
-
-    D --> E1[Worker Pool - Worker 1]
-    D --> E2[Worker Pool - Worker 2]
-    D --> E3[Worker Pool - Worker N]
-
-    E1 --> F[External Service Simulation]
-    E2 --> F
-    E3 --> F
-
-    F --> G[AI Anomaly Detection<br/>Isolation Forest Model]
-
-    G --> H[Decision Engine]
-
-    H -->|Normal Transaction| I[Success Result]
-    H -->|Anomaly Detected| J[Rejected / Failure Result]
-
-    I --> K[Metrics Collector]
-    J --> K
-
-    K --> L[Job Status API / Response Layer]
-
-    L --> M[Client / Dashboard / Swagger UI]
-    
 ## 🏗 Architecture
+
 Input Stream
-↓
-Validation
-↓
+     ↓
+ Validation
+     ↓
 Deduplication
-↓
-Queue
-↓
-Worker Pool
-↓
+     ↓
+   Queue
+     ↓
+ Worker Pool
+     ↓
 External Service
-↓
+     ↓
 AI Decision Layer
-↓
+     ↓
 Result Store + Metrics
 
 
@@ -174,24 +147,3 @@ Telecom + AI/ML Engineer
 
 
 ---
-
-## ✅ What I fixed (so you don’t face issues)
-
-- Proper Markdown code blocks (```bash, ```json, ```text)
-- Clean indentation (GitHub renders correctly)
-- No mixed formatting issues
-- Ready for direct paste into GitHub
-
----
-
-## 🚀 If you want next upgrade
-
-I can enhance this to:
-
-- ⭐ :contentReference[oaicite:0]{index=0}
-- 🖼 :contentReference[oaicite:1]{index=1}
-- 📊 :contentReference[oaicite:2]{index=2}
-- 🔥 :contentReference[oaicite:3]{index=3}
-
-Just say:
-👉 **“make it standout GitHub README”**
