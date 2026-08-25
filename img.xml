@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="AI Transaction System">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="2" value="Input Stream (FastAPI /submit)" style="rounded=1;fillColor=#D6EAF8;" vertex="1" parent="1">
+          <mxGeometry x="80" y="80" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="3" value="Validation Layer" style="rounded=1;fillColor=#D5F5E3;" vertex="1" parent="1">
+          <mxGeometry x="320" y="80" width="180" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="4" value="Deduplication Layer" style="rounded=1;fillColor=#FCF3CF;" vertex="1" parent="1">
+          <mxGeometry x="540" y="80" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="5" value="Async Queue" style="rounded=1;fillColor=#FADBD8;" vertex="1" parent="1">
+          <mxGeometry x="780" y="80" width="160" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="6" value="Worker Pool" style="rounded=1;fillColor=#E8DAEF;" vertex="1" parent="1">
+          <mxGeometry x="980" y="80" width="160" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="7" value="External Service" style="rounded=1;fillColor=#D6DBDF;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="80" width="180" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="8" value="Result Store" style="rounded=1;fillColor=#D1F2EB;" vertex="1" parent="1">
+          <mxGeometry x="980" y="200" width="180" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="9" value="Metrics Engine" style="rounded=1;fillColor=#FDEBD0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="200" width="180" height="60" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
